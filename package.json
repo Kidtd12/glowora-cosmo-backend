@@ -1,0 +1,38 @@
+{
+  "name": "cos_backend",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "migrate": "node src/utils/runMigrations.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "glowora",
+    "ecommerce",
+    "multi-vendor",
+    "cosmetics",
+    "express",
+    "mssql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "Glowora Multi-Vendor Cosmetics Marketplace Backend API",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "morgan": "^1.12.1",
+    "msnodesqlv8": "^6.3.0",
+    "mssql": "^12.8.4",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
