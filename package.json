@@ -6,6 +6,7 @@
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
     "migrate": "node src/utils/runMigrations.js",
+    "seed": "node database/seeds/seed_catalog.js",
     "test": "node --test tests/*.test.js"
   },
   "keywords": [
